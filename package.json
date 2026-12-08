@@ -40,6 +40,7 @@
     "@mercuryworkshop/scramjet-controller": "0.0.14",
     "@mercuryworkshop/scramjet-utils": "^0.0.3",
     "@titaniumnetwork-dev/ultraviolet": "https://github.com/titaniumnetwork-dev/Ultraviolet/releases/download/v3.2.10-headers/titaniumnetwork-dev-ultraviolet-3.2.10-headers.tgz",
+    "@vercel/speed-insights": "^2.1.1",
     "axios": "^1.20.0",
     "fastify": "^5.12.1",
     "mrrowisp": "^3.1.6",
